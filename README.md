@@ -1880,7 +1880,7 @@ However, scaling also introduces challenges such as high computational costs, en
 
 Therefore, the future of LLM development will focus not only on building larger models but also on creating more efficient, reliable, affordable, and responsible AI systems.
 
-# Gemini PROMPT
+# Gemini OUTPUT
 
 # The Impact of Scaling in Large Language Models (LLMs)
 
