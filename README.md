@@ -2665,3 +2665,38 @@ At each decode step, the model selects the next token from its probability distr
 * **Temperature & Top-p (Nucleus) Sampling:** **Temperature** scales how "creative" or conservative the distribution is, while **Top-p** restricts sampling to the smallest set of tokens whose cumulative probability exceeds a threshold (e.g., `0.9`). This is the standard production setup for chat.
 * **Constrained Decoding:** Forces the output to strictly match a JSON schema or grammar, which is essential for reliable tool-calling and software integration.
 
+# Comparison of ChatGPT and Gemini
+
+## 1. Detailed comparison
+
+| Criteria | ChatGPT | Gemini | Reason |
+| :--- | :--- | :--- | :--- |
+| **Accuracy** | 8.8/10 | 8.7/10 | Both explain LLM concepts correctly. ChatGPT gives safer, simpler explanations, while Gemini provides more technical details with a few claims that need qualification. |
+| **Creativity** | 8.5/10 | 9/10 | Gemini uses more technical analogies, advanced examples and varied explanations. |
+| **Hallucination Control** | 9/10 | 8.5/10 | ChatGPT is more cautious in presenting technical information. Gemini includes some oversimplified or strongly stated technical claims. |
+| **Reasoning** | 8.6/10 | 9.2/10 | Gemini explains advanced concepts such as MoE, KV Cache, prefill, decode and optimization in greater depth. |
+| **Speed** | N/A | N/A | Response generation times were not measured. |
+| **Engineering Usefulness** | 8.5/10 | 9.3/10 | Gemini provides more implementation-related concepts, deployment methods, GPU optimization and technical details. |
+
+## 2. Overall comparison
+
+| Model | Overall Score | Best For |
+| :--- | :--- | :--- |
+| **ChatGPT** | **8.7/10** | Clear explanations, academic assignments, exam preparation and beginner-friendly learning. |
+| **Gemini** | **8.9/10** | Technical depth, engineering analysis, implementation concepts and advanced learning. |
+
+## 3. Evaluation
+
+**ChatGPT – 8.7/10**
+**Strengths**
+- Excellent organization and readability.
+- Good step-by-step explanations.
+- Suitable for students and beginners.
+- More cautious presentation.
+
+**Gemini – 8.9/10**
+**Strengths**
+- Greater technical depth.
+- More advanced architectural explanations.
+- Better engineering-oriented details.
+- Stronger coverage of deployment and inference optimization.
