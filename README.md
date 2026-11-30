@@ -2665,7 +2665,7 @@ At each decode step, the model selects the next token from its probability distr
 * **Temperature & Top-p (Nucleus) Sampling:** **Temperature** scales how "creative" or conservative the distribution is, while **Top-p** restricts sampling to the smallest set of tokens whose cumulative probability exceeds a threshold (e.g., `0.9`). This is the standard production setup for chat.
 * **Constrained Decoding:** Forces the output to strictly match a JSON schema or grammar, which is essential for reliable tool-calling and software integration.
 
-# Comparison of ChatGPT and Gemini
+# COMPARISON OF CHATGPT AND GEMINI
 
 ## 1. Detailed comparison
 
@@ -2700,3 +2700,6 @@ At each decode step, the model selects the next token from its probability distr
 - More advanced architectural explanations.
 - Better engineering-oriented details.
 - Stronger coverage of deployment and inference optimization.
+
+# RESULT :
+Comprehensive Report on the Fundamentals of Generative AI and Large Language Models (LLMs) has been completed successfully.
